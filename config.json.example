@@ -1,0 +1,5 @@
+{
+  "wazuh_url": "https://YOUR_WAZUH_IP:55000",
+  "username": "your_username",
+  "password": "your_password"
+}

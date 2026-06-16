@@ -1,0 +1,24 @@
+{
+  "timestamp": "2024-06-09T14:23:03.000+0000",
+  "rule": {
+    "id": "5763",
+    "description": "sshd: brute force trying to get access to the system",
+    "level": 10,
+    "mitre": {
+      "id": ["T1110"],
+      "tactic": ["Credential Access"],
+      "technique": ["Brute Force"]
+    }
+  },
+  "agent": {
+    "id": "000",
+    "name": "web-server-01",
+    "ip": "10.0.0.5"
+  },
+  "data": {
+    "srcip": "192.168.1.105",
+    "srcport": "4532",
+    "dstuser": "root"
+  },
+  "full_log": "Jun 09 14:23:03 web-server-01 sshd[1234]: Failed password for root from 192.168.1.105 port 4532 ssh2"
+}

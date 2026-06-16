@@ -1,0 +1,3 @@
+config.json
+*.md
+__pycache__/
